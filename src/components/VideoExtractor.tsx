@@ -195,9 +195,9 @@ export default function VideoExtractor() {
               <h1 className="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                 Hisas Online Editor
               </h1>
-              <p className="text-gray-600 mt-1">قم بقص واستخراج أجزاء من الفيديوهات بسهولة</p>
+              <p className="text-gray-600 mt-1">Hisas Online - Noor Editor</p>
             </div>
-            <div className="flex items-center gap-3">
+            {/* <div className="flex items-center gap-3">
               <div className="text-sm text-gray-500">
                 <span className="font-medium">مجلد الحفظ:</span>
                 <br />
@@ -209,7 +209,7 @@ export default function VideoExtractor() {
               >
                 تغيير المجلد
               </button>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

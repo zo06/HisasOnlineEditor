@@ -19,7 +19,7 @@ const cairo = Cairo({
 });
 export const metadata: Metadata = {
   title: "Hisas Online Editor",
-  description: "Professional video JSON extractor for Hisas Online Editor - قم بقص واستخراج أجزاء من الفيديوهات بسهولة",
+  description: "Professional video JSON extractor for Hisas Online Editor",
 };
 
 export default function RootLayout({
